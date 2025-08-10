@@ -1,0 +1,108 @@
+{
+  "other_photos_v2": [
+    {
+      "uri": "this_profile's_activity_across_facebook/posts/media/your_posts/477322488_1145186774066920_4020661207204888132_n_562410792344524.jpg",
+      "creation_timestamp": 1661324782,
+      "media_metadata": {
+        "photo_metadata": {
+          "exif_data": [
+            {
+              "taken_timestamp": 1661324782
+            }
+          ]
+        }
+      }
+    },
+    {
+      "uri": "this_profile's_activity_across_facebook/posts/media/your_posts/477584026_1145186734066924_2147217140369024619_n_562410795677857.jpg",
+      "creation_timestamp": 1661324782,
+      "media_metadata": {
+        "photo_metadata": {
+          "exif_data": [
+            {
+              "taken_timestamp": 1661324782
+            }
+          ]
+        }
+      }
+    },
+    {
+      "uri": "this_profile's_activity_across_facebook/posts/media/your_posts/478048859_1145186737400257_2220010393935226142_n_562410799011190.jpg",
+      "creation_timestamp": 1661324782,
+      "media_metadata": {
+        "photo_metadata": {
+          "exif_data": [
+            {
+              "taken_timestamp": 1661324782
+            }
+          ]
+        }
+      }
+    },
+    {
+      "uri": "this_profile's_activity_across_facebook/posts/media/your_posts/477439486_1145186727400258_6865912976887588987_n_562410802344523.jpg",
+      "creation_timestamp": 1661324782,
+      "media_metadata": {
+        "photo_metadata": {
+          "exif_data": [
+            {
+              "taken_timestamp": 1661324782
+            }
+          ]
+        }
+      }
+    },
+    {
+      "uri": "this_profile's_activity_across_facebook/posts/media/your_posts/484302288_1170178414901089_627716339473577175_n_866924375226496.jpg",
+      "creation_timestamp": 1702988366,
+      "media_metadata": {
+        "photo_metadata": {
+          "exif_data": [
+            {
+              "taken_timestamp": 1703024237,
+              "modified_timestamp": 1703024237,
+              "orientation": 1,
+              "original_width": 1080,
+              "original_height": 2400
+            }
+          ]
+        }
+      }
+    },
+    {
+      "uri": "this_profile's_activity_across_facebook/posts/media/your_posts/486281390_1174397851145812_6941383554604213210_n_922393749679558.jpg",
+      "creation_timestamp": 1710919049,
+      "media_metadata": {
+        "photo_metadata": {
+          "exif_data": [
+            {
+              "taken_timestamp": 1710951358,
+              "camera_model": "CRT-NX1",
+              "orientation": 1,
+              "original_width": 1080,
+              "original_height": 2388
+            }
+          ]
+        }
+      }
+    },
+    {
+      "uri": "this_profile's_activity_across_facebook/posts/media/your_posts/486466920_1175570611028536_1983735115221861202_n_948010907117842.jpg",
+      "creation_timestamp": 1714540695,
+      "media_metadata": {
+        "photo_metadata": {
+          "exif_data": [
+            {
+              "taken_timestamp": 1714573015,
+              "modified_timestamp": 1714573015,
+              "camera_model": "CRT-NX1",
+              "orientation": 1,
+              "original_width": 1079,
+              "original_height": 613
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

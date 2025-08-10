@@ -1,0 +1,1224 @@
+[
+  {
+    "media": [
+      
+    ],
+    "label_values": [
+      {
+        "label": "Device ID",
+        "value": "A818BE8F-4485-43DE-B480-EA30B3990CB8"
+      },
+      {
+        "label": "Device ID at creation time",
+        "value": "A818BE8F-4485-43DE-B480-EA30B3990CB8"
+      },
+      {
+        "label": "Device ID details",
+        "dict": [
+          {
+            "label": "first_seen_time",
+            "timestamp_value": 1738079588
+          },
+          {
+            "label": "last_seen_time",
+            "timestamp_value": 1754641489
+          }
+        ]
+      },
+      {
+        "label": "Hardware ID",
+        "value": ""
+      },
+      {
+        "label": "Hardware ID history",
+        "vec": [
+          
+        ]
+      },
+      {
+        "label": "Google advertiser ID",
+        "value": ""
+      },
+      {
+        "label": "Google advertiser ID history",
+        "vec": [
+          
+        ]
+      },
+      {
+        "label": "OS type",
+        "value": "iOS"
+      },
+      {
+        "label": "OS version",
+        "value": "18.5"
+      },
+      {
+        "label": "Device type",
+        "value": "iPhone17,3"
+      },
+      {
+        "label": "Installer",
+        "value": ""
+      },
+      {
+        "label": "Manufacturer",
+        "value": ""
+      },
+      {
+        "label": "User agent",
+        "value": "LightSpeed [FBAN/MessengerLiteForiOS;FBAV/518.0.0.36.107;FBBV/769778401;FBDV/iPhone17,3;FBMD/iPhone;FBSN/iOS;FBSV/18.5;FBSS/3;FBCR/;FBID/phone;FBLC/en_GB;FBOP/0]"
+      },
+      {
+        "label": "Device ID history",
+        "dict": [
+          
+        ]
+      },
+      {
+        "label": "Android ID",
+        "value": ""
+      },
+      {
+        "label": "Android ID history",
+        "vec": [
+          
+        ]
+      },
+      {
+        "label": "Screen size",
+        "vec": [
+          {
+            "value": "852"
+          },
+          {
+            "value": "393"
+          }
+        ]
+      },
+      {
+        "label": "Device density",
+        "value": "3"
+      },
+      {
+        "label": "Is tablet?",
+        "value": "False"
+      },
+      {
+        "label": "Year device was made",
+        "value": ""
+      },
+      {
+        "label": "Number of CPU cores",
+        "value": "0"
+      },
+      {
+        "label": "Number of Google accounts",
+        "value": "0"
+      },
+      {
+        "label": "Current connection status",
+        "value": ""
+      },
+      {
+        "label": "Device ID history",
+        "dict": [
+          
+        ]
+      },
+      {
+        "label": "Android ID",
+        "value": ""
+      },
+      {
+        "label": "Hardware ID",
+        "value": ""
+      },
+      {
+        "label": "Google advertiser ID",
+        "value": ""
+      },
+      {
+        "label": "OS version",
+        "value": "18.5"
+      },
+      {
+        "label": "Device type",
+        "value": "iPhone17,3"
+      },
+      {
+        "label": "Screen size",
+        "vec": [
+          {
+            "value": "852"
+          },
+          {
+            "value": "393"
+          }
+        ]
+      },
+      {
+        "label": "Device density",
+        "value": "3"
+      },
+      {
+        "label": "Is tablet?",
+        "value": "False"
+      },
+      {
+        "label": "Year device was made",
+        "value": ""
+      },
+      {
+        "label": "Installer",
+        "value": ""
+      },
+      {
+        "label": "Number of CPU cores",
+        "value": "0"
+      },
+      {
+        "label": "Number of Google accounts",
+        "value": "0"
+      },
+      {
+        "label": "Manufacturer",
+        "value": ""
+      },
+      {
+        "label": "Device ID history",
+        "dict": [
+          
+        ]
+      },
+      {
+        "label": "Android ID",
+        "value": ""
+      },
+      {
+        "label": "Hardware ID",
+        "value": ""
+      },
+      {
+        "label": "Google advertiser ID",
+        "value": ""
+      },
+      {
+        "label": "OS version",
+        "value": ""
+      },
+      {
+        "label": "Device type",
+        "value": ""
+      },
+      {
+        "label": "Screen size",
+        "vec": [
+          
+        ]
+      },
+      {
+        "label": "Device density",
+        "value": "0"
+      },
+      {
+        "label": "Year device was made",
+        "value": ""
+      },
+      {
+        "label": "Installer",
+        "value": ""
+      },
+      {
+        "label": "Number of CPU cores",
+        "value": "0"
+      },
+      {
+        "label": "Number of Google accounts",
+        "value": "0"
+      },
+      {
+        "label": "Manufacturer",
+        "value": ""
+      }
+    ],
+    "fbid": "9006555086058945"
+  },
+  {
+    "media": [
+      
+    ],
+    "label_values": [
+      {
+        "label": "Device ID",
+        "value": "C43D191F-33AE-457E-9760-C8955E3A8EC1"
+      },
+      {
+        "label": "Device ID at creation time",
+        "value": "C43D191F-33AE-457E-9760-C8955E3A8EC1"
+      },
+      {
+        "label": "Device ID details",
+        "dict": [
+          {
+            "label": "first_seen_time",
+            "timestamp_value": 1738584639
+          },
+          {
+            "label": "last_seen_time",
+            "timestamp_value": 1754647462
+          }
+        ]
+      },
+      {
+        "label": "Hardware ID",
+        "value": ""
+      },
+      {
+        "label": "Hardware ID history",
+        "vec": [
+          
+        ]
+      },
+      {
+        "label": "Google advertiser ID",
+        "value": ""
+      },
+      {
+        "label": "Google advertiser ID history",
+        "vec": [
+          
+        ]
+      },
+      {
+        "label": "OS type",
+        "value": "Android"
+      },
+      {
+        "label": "OS version",
+        "value": "14"
+      },
+      {
+        "label": "Device type",
+        "value": "SM-A556E"
+      },
+      {
+        "label": "Installer",
+        "value": "com.facebook.system"
+      },
+      {
+        "label": "Manufacturer",
+        "value": "samsung"
+      },
+      {
+        "label": "User agent",
+        "value": "Dalvik/2.1.0 (Linux; U; Android 14; SM-A556E Build/UP1A.231005.007) [FBAN/Orca-Android;FBAV/518.0.0.53.109;FBPN/com.facebook.orca;FBLC/en_ZA;FBBV/769733649;FBCR/null;FBMF/samsung;FBBD/samsung;FBDV/SM-A556E;FBSV/14;FBCA/arm64-v8a:null;FBDM/{density=2.8125,width=1080,height=2116};FB_FW/1;] FBBK/1"
+      },
+      {
+        "label": "Device ID history",
+        "dict": [
+          
+        ]
+      },
+      {
+        "label": "Android ID",
+        "value": ""
+      },
+      {
+        "label": "Android ID history",
+        "vec": [
+          
+        ]
+      },
+      {
+        "label": "Screen size",
+        "vec": [
+          {
+            "value": "2116"
+          },
+          {
+            "value": "1080"
+          }
+        ]
+      },
+      {
+        "label": "Device density",
+        "value": "2.8125"
+      },
+      {
+        "label": "Is tablet?",
+        "value": "False"
+      },
+      {
+        "label": "Year device was made",
+        "value": "2016"
+      },
+      {
+        "label": "Number of CPU cores",
+        "value": "8"
+      },
+      {
+        "label": "Number of Google accounts",
+        "value": "0"
+      },
+      {
+        "label": "Current connection status",
+        "value": "197.89.88.174"
+      },
+      {
+        "label": "Device ID history",
+        "dict": [
+          
+        ]
+      },
+      {
+        "label": "Android ID",
+        "value": ""
+      },
+      {
+        "label": "Hardware ID",
+        "value": ""
+      },
+      {
+        "label": "Google advertiser ID",
+        "value": ""
+      },
+      {
+        "label": "OS version",
+        "value": "14"
+      },
+      {
+        "label": "Device type",
+        "value": "SM-A556E"
+      },
+      {
+        "label": "Screen size",
+        "vec": [
+          {
+            "value": "2116"
+          },
+          {
+            "value": "1080"
+          }
+        ]
+      },
+      {
+        "label": "Device density",
+        "value": "2.8125"
+      },
+      {
+        "label": "Is tablet?",
+        "value": "False"
+      },
+      {
+        "label": "Year device was made",
+        "value": "2016"
+      },
+      {
+        "label": "Installer",
+        "value": "com.facebook.system"
+      },
+      {
+        "label": "Number of CPU cores",
+        "value": "8"
+      },
+      {
+        "label": "Number of Google accounts",
+        "value": "0"
+      },
+      {
+        "label": "Manufacturer",
+        "value": "samsung"
+      },
+      {
+        "label": "Device ID history",
+        "dict": [
+          
+        ]
+      },
+      {
+        "label": "Android ID",
+        "value": ""
+      },
+      {
+        "label": "Hardware ID",
+        "value": ""
+      },
+      {
+        "label": "Google advertiser ID",
+        "value": ""
+      },
+      {
+        "label": "OS version",
+        "value": ""
+      },
+      {
+        "label": "Device type",
+        "value": ""
+      },
+      {
+        "label": "Screen size",
+        "vec": [
+          
+        ]
+      },
+      {
+        "label": "Device density",
+        "value": "0"
+      },
+      {
+        "label": "Year device was made",
+        "value": ""
+      },
+      {
+        "label": "Installer",
+        "value": ""
+      },
+      {
+        "label": "Number of CPU cores",
+        "value": "0"
+      },
+      {
+        "label": "Number of Google accounts",
+        "value": "0"
+      },
+      {
+        "label": "Manufacturer",
+        "value": ""
+      }
+    ],
+    "fbid": "9209110102501804"
+  },
+  {
+    "media": [
+      
+    ],
+    "label_values": [
+      {
+        "label": "Device ID",
+        "value": "F1D436E0-6EED-49AA-9C0F-523113379CEF"
+      },
+      {
+        "label": "Device ID at creation time",
+        "value": "F1D436E0-6EED-49AA-9C0F-523113379CEF"
+      },
+      {
+        "label": "Device ID details",
+        "dict": [
+          {
+            "label": "first_seen_time",
+            "timestamp_value": 1708682315
+          },
+          {
+            "label": "last_seen_time",
+            "timestamp_value": 1742229587
+          }
+        ]
+      },
+      {
+        "label": "Hardware ID",
+        "value": ""
+      },
+      {
+        "label": "Hardware ID history",
+        "vec": [
+          
+        ]
+      },
+      {
+        "label": "Google advertiser ID",
+        "value": ""
+      },
+      {
+        "label": "Google advertiser ID history",
+        "vec": [
+          
+        ]
+      },
+      {
+        "label": "OS type",
+        "value": "Android"
+      },
+      {
+        "label": "OS version",
+        "value": "14"
+      },
+      {
+        "label": "Device type",
+        "value": "CRT-NX1"
+      },
+      {
+        "label": "Installer",
+        "value": "com.android.vending"
+      },
+      {
+        "label": "Manufacturer",
+        "value": "HONOR"
+      },
+      {
+        "label": "User agent",
+        "value": "Dalvik/2.1.0 (Linux; U; Android 14; CRT-NX1 Build/HONORCRT-N31) [FBAN/Orca-Android;FBAV/498.0.0.64.109;FBPN/com.facebook.orca;FBLC/en_US;FBBV/707341501;FBCR/null;FBMF/HONOR;FBBD/HONOR;FBDV/CRT-NX1;FBSV/14;FBCA/arm64-v8a:null;FBDM/{density=3.0,width=1080,height=2280};FB_FW/1;] FBBK/1"
+      },
+      {
+        "label": "Device ID history",
+        "dict": [
+          
+        ]
+      },
+      {
+        "label": "Android ID",
+        "value": ""
+      },
+      {
+        "label": "Android ID history",
+        "vec": [
+          
+        ]
+      },
+      {
+        "label": "Screen size",
+        "vec": [
+          {
+            "value": "2280"
+          },
+          {
+            "value": "1080"
+          }
+        ]
+      },
+      {
+        "label": "Device density",
+        "value": "3"
+      },
+      {
+        "label": "Is tablet?",
+        "value": "False"
+      },
+      {
+        "label": "Year device was made",
+        "value": "2016"
+      },
+      {
+        "label": "Number of CPU cores",
+        "value": "8"
+      },
+      {
+        "label": "Number of Google accounts",
+        "value": "0"
+      },
+      {
+        "label": "Current connection status",
+        "value": "197.89.88.14"
+      },
+      {
+        "label": "Device ID history",
+        "dict": [
+          
+        ]
+      },
+      {
+        "label": "Android ID",
+        "value": ""
+      },
+      {
+        "label": "Hardware ID",
+        "value": ""
+      },
+      {
+        "label": "Google advertiser ID",
+        "value": ""
+      },
+      {
+        "label": "OS version",
+        "value": ""
+      },
+      {
+        "label": "Device type",
+        "value": ""
+      },
+      {
+        "label": "Screen size",
+        "vec": [
+          
+        ]
+      },
+      {
+        "label": "Device density",
+        "value": "0"
+      },
+      {
+        "label": "Is tablet?",
+        "value": "False"
+      },
+      {
+        "label": "Year device was made",
+        "value": ""
+      },
+      {
+        "label": "Installer",
+        "value": ""
+      },
+      {
+        "label": "Number of CPU cores",
+        "value": "0"
+      },
+      {
+        "label": "Number of Google accounts",
+        "value": "0"
+      },
+      {
+        "label": "Manufacturer",
+        "value": ""
+      },
+      {
+        "label": "Device ID history",
+        "dict": [
+          
+        ]
+      },
+      {
+        "label": "Android ID",
+        "value": ""
+      },
+      {
+        "label": "Hardware ID",
+        "value": ""
+      },
+      {
+        "label": "Google advertiser ID",
+        "value": ""
+      },
+      {
+        "label": "OS version",
+        "value": ""
+      },
+      {
+        "label": "Device type",
+        "value": ""
+      },
+      {
+        "label": "Screen size",
+        "vec": [
+          
+        ]
+      },
+      {
+        "label": "Device density",
+        "value": "0"
+      },
+      {
+        "label": "Year device was made",
+        "value": ""
+      },
+      {
+        "label": "Installer",
+        "value": ""
+      },
+      {
+        "label": "Number of CPU cores",
+        "value": "0"
+      },
+      {
+        "label": "Number of Google accounts",
+        "value": "0"
+      },
+      {
+        "label": "Manufacturer",
+        "value": ""
+      }
+    ],
+    "fbid": "24877620075218236"
+  },
+  {
+    "media": [
+      
+    ],
+    "label_values": [
+      {
+        "label": "Device ID",
+        "value": "4D5CBF60-64D1-48E9-BF78-9103A06C6C7B"
+      },
+      {
+        "label": "Device ID at creation time",
+        "value": "4D5CBF60-64D1-48E9-BF78-9103A06C6C7B"
+      },
+      {
+        "label": "Device ID details",
+        "dict": [
+          {
+            "label": "first_seen_time",
+            "timestamp_value": 1653301527
+          },
+          {
+            "label": "last_seen_time",
+            "timestamp_value": 1739787715
+          }
+        ]
+      },
+      {
+        "label": "Hardware ID",
+        "value": ""
+      },
+      {
+        "label": "Hardware ID history",
+        "vec": [
+          
+        ]
+      },
+      {
+        "label": "Google advertiser ID",
+        "value": ""
+      },
+      {
+        "label": "Google advertiser ID history",
+        "vec": [
+          
+        ]
+      },
+      {
+        "label": "OS type",
+        "value": "Android"
+      },
+      {
+        "label": "OS version",
+        "value": "14"
+      },
+      {
+        "label": "Device type",
+        "value": "SM-A536E"
+      },
+      {
+        "label": "Installer",
+        "value": "com.facebook.system"
+      },
+      {
+        "label": "Manufacturer",
+        "value": "samsung"
+      },
+      {
+        "label": "User agent",
+        "value": "Dalvik/2.1.0 (Linux; U; Android 14; SM-A536E Build/UP1A.231005.007) [FBAN/Orca-Android;FBAV/494.0.0.61.104;FBPN/com.facebook.orca;FBLC/en_ZA;FBBV/696715493;FBCR/Cell C;FBMF/samsung;FBBD/samsung;FBDV/SM-A536E;FBSV/14;FBCA/arm64-v8a:null;FBDM/{density=2.8125,width=1080,height=2177};FB_FW/1;] FBBK/1"
+      },
+      {
+        "label": "Device ID history",
+        "dict": [
+          
+        ]
+      },
+      {
+        "label": "Android ID",
+        "value": ""
+      },
+      {
+        "label": "Android ID history",
+        "vec": [
+          
+        ]
+      },
+      {
+        "label": "Screen size",
+        "vec": [
+          {
+            "value": "2177"
+          },
+          {
+            "value": "1080"
+          }
+        ]
+      },
+      {
+        "label": "Device density",
+        "value": "2.8125"
+      },
+      {
+        "label": "Is tablet?",
+        "value": "False"
+      },
+      {
+        "label": "Year device was made",
+        "value": "2016"
+      },
+      {
+        "label": "Number of CPU cores",
+        "value": "8"
+      },
+      {
+        "label": "Number of Google accounts",
+        "value": "1"
+      },
+      {
+        "label": "Current connection status",
+        "value": "41.133.71.65"
+      },
+      {
+        "label": "Device ID history",
+        "dict": [
+          
+        ]
+      },
+      {
+        "label": "Android ID",
+        "value": ""
+      },
+      {
+        "label": "Hardware ID",
+        "value": ""
+      },
+      {
+        "label": "Google advertiser ID",
+        "value": ""
+      },
+      {
+        "label": "OS version",
+        "value": ""
+      },
+      {
+        "label": "Device type",
+        "value": ""
+      },
+      {
+        "label": "Screen size",
+        "vec": [
+          
+        ]
+      },
+      {
+        "label": "Device density",
+        "value": "0"
+      },
+      {
+        "label": "Is tablet?",
+        "value": "False"
+      },
+      {
+        "label": "Year device was made",
+        "value": ""
+      },
+      {
+        "label": "Installer",
+        "value": ""
+      },
+      {
+        "label": "Number of CPU cores",
+        "value": "0"
+      },
+      {
+        "label": "Number of Google accounts",
+        "value": "0"
+      },
+      {
+        "label": "Manufacturer",
+        "value": ""
+      },
+      {
+        "label": "Device ID history",
+        "dict": [
+          
+        ]
+      },
+      {
+        "label": "Android ID",
+        "value": ""
+      },
+      {
+        "label": "Hardware ID",
+        "value": ""
+      },
+      {
+        "label": "Google advertiser ID",
+        "value": ""
+      },
+      {
+        "label": "OS version",
+        "value": ""
+      },
+      {
+        "label": "Device type",
+        "value": ""
+      },
+      {
+        "label": "Screen size",
+        "vec": [
+          
+        ]
+      },
+      {
+        "label": "Device density",
+        "value": "0"
+      },
+      {
+        "label": "Year device was made",
+        "value": ""
+      },
+      {
+        "label": "Installer",
+        "value": ""
+      },
+      {
+        "label": "Number of CPU cores",
+        "value": "0"
+      },
+      {
+        "label": "Number of Google accounts",
+        "value": "0"
+      },
+      {
+        "label": "Manufacturer",
+        "value": ""
+      }
+    ],
+    "fbid": "5081499551966424"
+  },
+  {
+    "media": [
+      
+    ],
+    "label_values": [
+      {
+        "label": "Device ID",
+        "value": "6062427B-920E-4A12-85DF-CDE31F153DAD"
+      },
+      {
+        "label": "Device ID at creation time",
+        "value": ""
+      },
+      {
+        "label": "Device ID details",
+        "dict": [
+          {
+            "label": "first_seen_time",
+            "timestamp_value": 1524033239
+          },
+          {
+            "label": "last_seen_time",
+            "timestamp_value": 1668853280
+          }
+        ]
+      },
+      {
+        "label": "Hardware ID",
+        "value": ""
+      },
+      {
+        "label": "Hardware ID history",
+        "vec": [
+          
+        ]
+      },
+      {
+        "label": "Google advertiser ID",
+        "value": ""
+      },
+      {
+        "label": "Google advertiser ID history",
+        "vec": [
+          
+        ]
+      },
+      {
+        "label": "OS type",
+        "value": "Android"
+      },
+      {
+        "label": "OS version",
+        "value": "8.1.0"
+      },
+      {
+        "label": "Device type",
+        "value": "CLT-L29"
+      },
+      {
+        "label": "Installer",
+        "value": "com.android.vending"
+      },
+      {
+        "label": "Manufacturer",
+        "value": "HUAWEI"
+      },
+      {
+        "label": "User agent",
+        "value": "Dalvik/2.1.0 (Linux; U; Android 8.1.0; CLT-L29 Build/HUAWEICLT-L29) [FBAN/Orca-Android;FBAV/372.0.0.10.112;FBPN/com.facebook.orca;FBLC/en_ZA;FBBV/387305625;FBCR/Vodacom SA;FBMF/HUAWEI;FBBD/HUAWEI;FBDV/CLT-L29;FBSV/8.1.0;FBCA/armeabi-v7a:armeabi;FBDM/{density=3.0,width=1080,height=2118};FB_FW/1;] FBBK/1"
+      },
+      {
+        "label": "Device ID history",
+        "dict": [
+          {
+            "label": "BD3E0578-222A-4E44-A3DD-55484F2B5273",
+            "dict": [
+              {
+                "label": "first_seen_time",
+                "timestamp_value": 1653297166
+              },
+              {
+                "label": "last_seen_time",
+                "timestamp_value": 1653297166
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Android ID",
+        "value": ""
+      },
+      {
+        "label": "Android ID history",
+        "vec": [
+          
+        ]
+      },
+      {
+        "label": "Screen size",
+        "vec": [
+          {
+            "value": "2118"
+          },
+          {
+            "value": "1080"
+          }
+        ]
+      },
+      {
+        "label": "Device density",
+        "value": "3"
+      },
+      {
+        "label": "Is tablet?",
+        "value": "False"
+      },
+      {
+        "label": "Year device was made",
+        "value": "2016"
+      },
+      {
+        "label": "Number of CPU cores",
+        "value": "8"
+      },
+      {
+        "label": "Number of Google accounts",
+        "value": "2"
+      },
+      {
+        "label": "Current connection status",
+        "value": "197.93.137.155"
+      },
+      {
+        "label": "Device ID history",
+        "dict": [
+          
+        ]
+      },
+      {
+        "label": "Android ID",
+        "value": ""
+      },
+      {
+        "label": "Hardware ID",
+        "value": ""
+      },
+      {
+        "label": "Google advertiser ID",
+        "value": ""
+      },
+      {
+        "label": "OS version",
+        "value": ""
+      },
+      {
+        "label": "Device type",
+        "value": ""
+      },
+      {
+        "label": "Screen size",
+        "vec": [
+          
+        ]
+      },
+      {
+        "label": "Device density",
+        "value": "0"
+      },
+      {
+        "label": "Is tablet?",
+        "value": "False"
+      },
+      {
+        "label": "Year device was made",
+        "value": ""
+      },
+      {
+        "label": "Installer",
+        "value": ""
+      },
+      {
+        "label": "Number of CPU cores",
+        "value": "0"
+      },
+      {
+        "label": "Number of Google accounts",
+        "value": "0"
+      },
+      {
+        "label": "Manufacturer",
+        "value": ""
+      },
+      {
+        "label": "Device ID history",
+        "dict": [
+          
+        ]
+      },
+      {
+        "label": "Android ID",
+        "value": ""
+      },
+      {
+        "label": "Hardware ID",
+        "value": ""
+      },
+      {
+        "label": "Google advertiser ID",
+        "value": ""
+      },
+      {
+        "label": "OS version",
+        "value": ""
+      },
+      {
+        "label": "Device type",
+        "value": ""
+      },
+      {
+        "label": "Screen size",
+        "vec": [
+          
+        ]
+      },
+      {
+        "label": "Device density",
+        "value": "0"
+      },
+      {
+        "label": "Year device was made",
+        "value": ""
+      },
+      {
+        "label": "Installer",
+        "value": ""
+      },
+      {
+        "label": "Number of CPU cores",
+        "value": "0"
+      },
+      {
+        "label": "Number of Google accounts",
+        "value": "0"
+      },
+      {
+        "label": "Manufacturer",
+        "value": ""
+      }
+    ],
+    "fbid": "245035572740490"
+  }
+]
